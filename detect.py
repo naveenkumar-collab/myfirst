@@ -4,6 +4,6 @@ from ultralytics import YOLO
 model = YOLO("yolo11n.pt")
 
 # Run object detection on a sample image
-results = model("https://ultralytics.com/images/bus.jpg", save=True)
+results = model(r"C:\testFFMPEG", save=True)
 
 print("Object detection completed!")
